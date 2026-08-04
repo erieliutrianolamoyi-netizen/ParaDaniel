@@ -1,0 +1,505 @@
+/* ===========================
+   CONFIGURACIÓN GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6e8,
+        #ffe5ef,
+        #ffd0e0,
+        #ffc2d6
+    );
+
+}
+
+/* ===========================
+   CORAZONES DE FONDO
+=========================== */
+
+#hearts{
+
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:-1;
+
+}
+
+.heart{
+
+    position:absolute;
+    color:#ff5f95;
+    opacity:.25;
+    animation:float linear forwards;
+
+}
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(110vh) rotate(0deg);
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:.35;
+
+    }
+
+    to{
+
+        transform:translateY(-120px) rotate(360deg);
+        opacity:0;
+
+    }
+
+}
+
+/* ===========================
+   PANTALLA DE BIENVENIDA
+=========================== */
+
+.welcome{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+}
+
+/* ===========================
+   TARJETA
+=========================== */
+
+.card{
+
+    width:100%;
+    max-width:650px;
+
+    background:rgba(255,255,255,.78);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    padding:55px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.15);
+
+    animation:fade .8s;
+
+}
+
+.card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:72px;
+
+    color:#d6336c;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   BOTONES
+=========================== */
+
+button{
+
+    margin-top:35px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#d6336c;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 12px 25px rgba(214,51,108,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 35px rgba(214,51,108,.45);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===========================
+   CARTA
+=========================== */
+
+.hidden{
+
+    display:none;
+
+}
+
+.letter{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:70px 20px;
+
+}
+
+.paper{
+
+    width:100%;
+
+    max-width:800px;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:60px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+    animation:slide .8s;
+
+}
+
+.paper h1{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:64px;
+
+    color:#d6336c;
+
+}
+
+.mensaje{
+
+    margin-top:35px;
+
+    color:#555;
+
+    line-height:2;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.contador-section{
+
+    margin-top:50px;
+
+    text-align:center;
+
+}
+
+.contador-section h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:48px;
+
+    color:#d6336c;
+
+}
+
+.fecha{
+
+    margin-top:10px;
+
+    color:#888;
+
+    font-style:italic;
+
+    margin-bottom:30px;
+
+}
+
+.contador{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:18px;
+
+}
+
+.box{
+
+    background:#ffe7f0;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    transition:.3s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.box span{
+
+    display:block;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    color:#d6336c;
+
+}
+
+.box small{
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+/* ===========================
+   FOTO
+=========================== */
+
+.foto{
+
+    margin-top:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.foto img{
+
+    width:260px;
+
+    border-radius:25px;
+
+    border:8px solid white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    transition:.4s;
+
+}
+
+.foto img:hover{
+
+    transform:scale(1.05) rotate(-2deg);
+
+}
+
+/* ===========================
+   FINAL
+=========================== */
+
+.final{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-size:20px;
+
+    color:#d6336c;
+
+    line-height:2;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes slide{
+
+    from{
+
+        opacity:0;
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .card{
+
+        padding:35px;
+
+    }
+
+    .card h1{
+
+        font-size:54px;
+
+    }
+
+    .paper{
+
+        padding:35px;
+
+    }
+
+    .paper h1{
+
+        font-size:52px;
+
+    }
+
+    .contador{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .contador-section h2{
+
+        font-size:38px;
+
+    }
+
+    .foto img{
+
+        width:220px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .card h1{
+
+        font-size:46px;
+
+    }
+
+    .paper h1{
+
+        font-size:44px;
+
+    }
+
+    .mensaje{
+
+        font-size:16px;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
